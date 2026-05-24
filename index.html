@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FrameShield AI — local, explainable financial-framing signals for supported feeds and inboxes. Signal, not a verdict.">
+  <title>FrameShield AI — Signal, not a verdict</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand">
+        <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#60a5fa"/>
+              <stop offset="100%" stop-color="#2e4a7d"/>
+            </linearGradient>
+          </defs>
+          <path d="M32 6 L52 14 V32 C52 46 42 56 32 58 C22 56 12 46 12 32 V14 Z" fill="url(#g)" stroke="#93c5fd" stroke-width="1.3"/>
+          <path d="M22 24 V20 H26 M42 24 V20 H38 M22 40 V44 H26 M42 40 V44 H38" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">FrameShield AI</span>
+      </div>
+      <h1>Read financial hype more carefully.</h1>
+      <p class="lede">
+        A Chrome extension that surfaces possible framing, phishing, and scam-pattern
+        signals in financial content on the feeds and inboxes you already use.
+        Local inference, no remote calls, signal not a verdict.
+      </p>
+      <div class="cta-row">
+        <a class="cta-primary" href="#install">Install</a>
+        <a class="cta-secondary" href="#privacy">Privacy</a>
+        <a class="cta-secondary" href="https://github.com/batresnja-bot/frameshield-site">Source</a>
+      </div>
+      <p class="caveat">English-first · Currently in monitored pilot · Signal not verdict</p>
+    </header>
+
+    <section class="features">
+      <h2 class="section-eyebrow">What it does</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Framing detection</h3>
+          <p>
+            Flags urgency, guarantee, hype, insider-cue, bandwagon, scam-template,
+            phishing, and 8 other framing patterns across 26+ supported platforms
+            (X, LinkedIn, Reddit, Gmail, Outlook, Stocktwits, TradingView, etc.).
+          </p>
+        </div>
+        <div class="feature">
+          <h3>Token contract scanner</h3>
+          <p>
+            Paste any EVM token address. We query GoPlus Security + DexScreener and
+            return a structured safety report — honeypot, mint rights, holder
+            concentration, LP lock, FDV ratio. Five chains supported.
+          </p>
+        </div>
+        <div class="feature">
+          <h3>URL pre-click safety</h3>
+          <p>
+            When you click a link inside a flagged post, we run 7 local heuristics
+            (shorteners, suspicious TLDs, brand impersonation, IDN homograph,
+            crypto-bait, raw IPs, hand-curated blocklist) and warn before
+            navigation if the URL looks risky.
+          </p>
+        </div>
+        <div class="feature">
+          <h3>AI-generated text detection</h3>
+          <p>
+            Heuristic flag for posts that look LLM-shaped (em-dash overuse,
+            "Moreover/Furthermore" transition openers, "It's worth noting that..."
+            hedges, inline numbered lists, structured Pros/Cons). Soft signal —
+            never escalates a post on its own.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy">
+      <h2 class="section-eyebrow">Privacy posture</h2>
+      <ul>
+        <li><strong>Inference runs locally.</strong> All analysis happens in your browser via a bundled MiniLM model + deterministic rule engine. No post content is sent to FrameShield.</li>
+        <li><strong>No telemetry.</strong> Activity counters are kept in <code>chrome.storage.local</code> only and never transmitted.</li>
+        <li><strong>Token contract scanner uses two public APIs.</strong> When you click "Scan", the EVM contract address (a public on-chain identifier, not personal data) is sent to GoPlus Security and DexScreener. The result is cached locally for 24 hours.</li>
+        <li><strong>URL pre-click safety is fully local.</strong> No URL is ever sent off-device for safety checks.</li>
+        <li><strong>You control everything.</strong> Turn FrameShield off globally, per site, per platform, or per pattern. Clear local data at any time.</li>
+        <li><strong>High-privacy surfaces are opt-in.</strong> Gmail, Outlook, Yahoo Mail, Proton, iCloud, Discord, WhatsApp Web all default to off and require explicit opt-in.</li>
+      </ul>
+      <p class="privacy-link">
+        Full privacy policy: <a href="./privacy.html">/privacy</a>
+      </p>
+    </section>
+
+    <section class="not-what">
+      <h2 class="section-eyebrow">What it isn't</h2>
+      <ul>
+        <li>Not a truth detector — it does not say whether a post is true.</li>
+        <li>Not investment advice — every signal is a reading aid, not a recommendation.</li>
+        <li>Not a moderation tool — it does not block, hide, report, or delete content.</li>
+        <li>Not a guarantee — false positives and false negatives happen. Use your own judgment.</li>
+      </ul>
+    </section>
+
+    <section id="install" class="install">
+      <h2 class="section-eyebrow">Install</h2>
+      <p>
+        FrameShield AI is currently in a Chrome Web Store review queue. While we wait
+        for approval, you can install the unpacked extension from
+        <a href="https://github.com/batresnja-bot/frameshield-site">the source repository</a>.
+        See <code>CHROME_SMOKE_TEST.md</code> for the supported sites and known limits.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>
+        FrameShield AI &copy; 2026 Enrino Skiljan. All rights reserved.
+        · <a href="./privacy.html">Privacy</a>
+        · <a href="mailto:[email protected]">Contact</a>
+      </p>
+      <p class="footer-caveat">Signal, not a verdict.</p>
+    </footer>
+  </main>
+</body>
+</html>

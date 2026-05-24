@@ -1,0 +1,256 @@
+/* FrameShield AI marketing + privacy page styles.
+   Single-file CSS, no dependencies. Deployable to any static host
+   (GitHub Pages, Netlify, Cloudflare Pages, Vercel). */
+
+:root {
+  --bg: #0b1220;
+  --bg-elev: #11192c;
+  --surface: #131c33;
+  --text: #e2e8f0;
+  --text-soft: #94a3b8;
+  --text-faint: #64748b;
+  --accent: #60a5fa;
+  --accent-deep: #2e4a7d;
+  --border: rgba(255, 255, 255, 0.06);
+  --border-soft: rgba(255, 255, 255, 0.04);
+  --radius: 14px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+  font-family: 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+  font-size: 0.92em;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1px 6px;
+  border-radius: 4px;
+  color: #c7d2fe;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+}
+
+/* ── Hero ───────────────────────────────────────────────── */
+.hero { margin-bottom: 56px; }
+.hero-compact { margin-bottom: 32px; }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.brand-link { text-decoration: none; color: inherit; }
+.brand-name {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px 0;
+  color: #f1f5f9;
+}
+.lede {
+  font-size: 17px;
+  color: var(--text-soft);
+  margin: 0 0 28px 0;
+  max-width: 640px;
+}
+
+.cta-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.cta-primary, .cta-secondary {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: filter 140ms ease, transform 140ms ease;
+}
+.cta-primary {
+  background: var(--accent);
+  color: #061021;
+  border: 1px solid var(--accent);
+}
+.cta-secondary {
+  background: var(--bg-elev);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.cta-primary:hover, .cta-secondary:hover {
+  filter: brightness(1.1);
+  text-decoration: none;
+}
+.cta-primary:active, .cta-secondary:active { transform: scale(0.98); }
+
+.caveat {
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-top: 18px;
+  letter-spacing: 0.02em;
+}
+
+/* ── Section eyebrows ──────────────────────────────────── */
+.section-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  color: var(--accent);
+  margin: 0 0 18px 0;
+}
+
+/* ── Features grid ──────────────────────────────────────── */
+.features { margin-bottom: 56px; }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+.feature {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.feature h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+.feature p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+/* ── Privacy section on home ───────────────────────────── */
+.privacy {
+  margin-bottom: 56px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.privacy ul {
+  margin: 0 0 18px 0;
+  padding-left: 18px;
+}
+.privacy li {
+  margin-bottom: 10px;
+  color: var(--text-soft);
+  font-size: 14.5px;
+}
+.privacy li strong {
+  color: var(--text);
+}
+.privacy-link {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+/* ── Not-what section ──────────────────────────────────── */
+.not-what {
+  margin-bottom: 56px;
+}
+.not-what ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.not-what li {
+  margin-bottom: 8px;
+  color: var(--text-soft);
+  font-size: 14.5px;
+}
+
+/* ── Install ────────────────────────────────────────────── */
+.install {
+  margin-bottom: 56px;
+  padding: 24px;
+  background: var(--bg-elev);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+.install p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 14.5px;
+}
+
+/* ── Footer ─────────────────────────────────────────────── */
+.footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-faint);
+  text-align: center;
+}
+.footer p { margin: 4px 0; }
+.footer-caveat {
+  font-style: italic;
+  color: var(--text-faint);
+}
+
+/* ── Privacy policy page ───────────────────────────────── */
+.privacy-page h1 { font-size: 32px; }
+.privacy-page .lede { font-size: 14px; color: var(--text-faint); }
+.policy-section {
+  margin-bottom: 32px;
+}
+.policy-section h2 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: var(--text);
+}
+.policy-section p,
+.policy-section li {
+  font-size: 14.5px;
+  color: var(--text-soft);
+}
+.policy-section ul {
+  padding-left: 22px;
+  margin: 0 0 12px 0;
+}
+.policy-section li {
+  margin-bottom: 6px;
+}
+.policy-section strong { color: var(--text); }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 32px; }
+  .container { padding: 32px 18px 56px; }
+}

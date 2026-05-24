@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FrameShield AI privacy policy.">
+  <title>FrameShield AI — Privacy Policy</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="container privacy-page">
+    <header class="hero hero-compact">
+      <div class="brand">
+        <a href="./index.html" class="brand-link"><span class="brand-name">FrameShield AI</span></a>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="lede">Last updated: 2026-05-24.</p>
+    </header>
+
+    <section class="policy-section">
+      <h2>Single-purpose statement</h2>
+      <p>
+        FrameShield AI surfaces local, explainable signals for possible financial
+        framing, phishing, and scam-pattern language in visible content on
+        supported websites. It shows signals and evidence snippets, not truth
+        verdicts, moderation decisions, or financial advice.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Data collection</h2>
+      <p>FrameShield AI does <strong>not</strong> collect:</p>
+      <ul>
+        <li>Personally identifiable information (PII).</li>
+        <li>Health information.</li>
+        <li>Financial or payment information.</li>
+        <li>Authentication information (passwords, 2FA codes, session tokens).</li>
+        <li>Personal communications (private messages, drafts, emails).</li>
+        <li>Location information.</li>
+        <li>Web browsing history.</li>
+        <li>User activity beyond what is required to display the in-page badge.</li>
+      </ul>
+      <p>FrameShield AI <strong>does</strong> read:</p>
+      <ul>
+        <li>
+          <strong>Visible page text on supported sites</strong>, processed
+          in-memory by the bundled local inference model. The text is not
+          stored on disk and is not transmitted off the device. Raw post and
+          email text is discarded as soon as the analysis completes.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <h2>Local storage</h2>
+      <p>
+        FrameShield AI uses Chrome's <code>chrome.storage.local</code> API to
+        persist:
+      </p>
+      <ul>
+        <li>User preferences (on/off state, per-platform toggles, muted patterns, sensitivity setting).</li>
+        <li>Per-platform activity counters (posts scanned, badges shown). These counters are aggregate; they do not include post text or URLs.</li>
+        <li>Onboarding state (whether the first-run banner has been dismissed).</li>
+        <li>Optional locally-cached safety reports from the Token Scanner (24-hour TTL).</li>
+      </ul>
+      <p>
+        You can clear all local data at any time via the Settings page →
+        Privacy → Clear local data.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>External requests</h2>
+      <p>
+        FrameShield AI runs all inference locally and makes no remote calls during
+        normal use. The single exception is the optional <strong>Token Scanner</strong>
+        feature inside the Settings page. When you explicitly click "Scan" on a
+        token contract address, the extension sends:
+      </p>
+      <ul>
+        <li>The chain id and the public EVM contract address to <a href="https://gopluslabs.io">GoPlus Security</a> (free public API).</li>
+        <li>The same contract address to <a href="https://docs.dexscreener.com/api/reference">DexScreener</a> (free public API).</li>
+      </ul>
+      <p>
+        Both endpoints receive only the contract address (a public on-chain
+        identifier, not personally identifying data). The extension does not send
+        your wallet address, IP address (beyond what the request carries by
+        default), browser session, or any identifier.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>What we do not do</h2>
+      <ul>
+        <li>We do not sell or transfer user data to third parties.</li>
+        <li>We do not use user data for purposes unrelated to the single purpose stated above.</li>
+        <li>We do not use user data to determine creditworthiness or for lending purposes.</li>
+        <li>We do not place tracking cookies or analytics on the websites you visit.</li>
+        <li>We do not have a server-side component that receives your data.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <h2>High-privacy surfaces</h2>
+      <p>
+        Several supported surfaces default to <strong>off</strong> and require explicit
+        opt-in through the Settings page:
+      </p>
+      <ul>
+        <li>Email: Gmail, Outlook, Yahoo Mail, Proton Mail, iCloud Mail.</li>
+        <li>Messaging: Discord, WhatsApp Web.</li>
+      </ul>
+      <p>
+        These surfaces are guarded against scanning compose surfaces, drafts,
+        attachments, or private direct messages. The popup shows a prominent
+        privacy notice whenever you are on a high-privacy surface.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Excluded surfaces</h2>
+      <p>FrameShield AI does not scan, and is not designed to be used on:</p>
+      <ul>
+        <li>Banking, brokerage, or payment-account surfaces.</li>
+        <li>Password manager interfaces.</li>
+        <li>Healthcare or government surfaces.</li>
+        <li>Private chats and direct messages.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <h2>Children</h2>
+      <p>
+        FrameShield AI is not directed at children under the age of 13. The
+        extension does not knowingly collect data from children.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this policy as the extension's features evolve. Material
+        changes will be reflected by an updated "Last updated" date at the top
+        of this page and, where appropriate, by an in-extension notice.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Contact</h2>
+      <p>
+        Privacy questions: <a href="mailto:[email protected]">[email protected]</a>.
+        Security reports: see <a href="https://github.com/batresnja-bot/frameshield-site/blob/main/SECURITY.md">SECURITY.md</a> in the source repository.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>
+        FrameShield AI &copy; 2026 Enrino Skiljan. All rights reserved.
+        · <a href="./index.html">Home</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
